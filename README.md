@@ -4,11 +4,7 @@ A native Mac app for building colour palettes from one colour.
 
 **[Download the latest version](https://github.com/ozgurdesign/irogasane/releases/latest)** · [irogasane.com](https://irogasane.com) · [Sponsor on GitHub](https://github.com/sponsors/ozgurdesign)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="screenshots/contrast-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="screenshots/contrast-light.png">
-  <img alt="Irogasane checking colour contrast with WCAG 2 and APCA curves" src="screenshots/contrast-light.png">
-</picture>
+![Irogasane for macOS](screenshots/irogasane.gif)
 
 ## What it does
 
